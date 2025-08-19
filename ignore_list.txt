@@ -1,0 +1,10 @@
+# Lines starting with # are comments
+sample
+trailer
+preview
+test_clip
+deleted scenes
+title
+stills gallery
+poster.jpg
+movie.nfo
